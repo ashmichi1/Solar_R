@@ -1,0 +1,7 @@
+import React from 'react'
+
+export default function ListaUsuarios() {
+  return (
+    <h1>Lista de Usuarios</h1>
+  )
+}
