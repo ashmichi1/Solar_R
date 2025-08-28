@@ -9,9 +9,14 @@ export class UsuariosService {
 
   constructor(private prisma: PrismaService) {}
 
-  create(createUsuarioDto: CreateUsuarioDto) {
-    return 'This action adds a new usuario';
+  async create(createUsuarioDto: CreateUsuarioDto) {
+      return  await this.prisma.user.create({
+          data : createUsuarioDto
+      });
   }
+
+
+
 
   findAll() {
     return this.prisma.user.findMany();

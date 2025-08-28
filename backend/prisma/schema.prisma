@@ -14,7 +14,7 @@ datasource db {
   url      = "file:./dev.db"
 }
 
-model User {
+model user {
   id        String   @id @default(cuid())
   email     String   @unique
   first_name      String
